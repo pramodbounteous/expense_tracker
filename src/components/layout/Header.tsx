@@ -1,13 +1,13 @@
-import { useDispatch, useSelector } from "react-redux";
-import type { RootState } from "@/app/store";
+import { useDispatch } from "react-redux";
+//import type { RootState } from "@/app/store";
 import { logout } from "@/features/auth/authSlice";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Menu, User } from "lucide-react";
+import {  User } from "lucide-react";
 
 export default function Header() {
   const dispatch = useDispatch();
-  const user = useSelector((state: RootState) => state.auth.user);
+  //const user = useSelector((state: RootState) => state.auth.user);
   const [open, setOpen] = useState(false);
 
   return (
